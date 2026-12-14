@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #20352d;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.container {
+    width: min(92%, 1050px);
+    margin: 0 auto;
+}
+
+header {
+    background: #194b3b;
+    color: white;
+    padding: 2.5rem 0;
+}
+
+.organisation {
+    font-weight: bold;
+    letter-spacing: 0.04em;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+.subtitle {
+    max-width: 650px;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    list-style: none;
+    padding: 0;
+}
+
+    .navigation a {
+        color: rgb(0, 255, 213);
+        font-weight: bold;
+        text-underline-offset: 4px;
+    }
+
+a:focus-visible {
+    outline: 3px solid #f2b544;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    background: white;
+    color: #194b3b;
+    padding: 0.75rem;
+    z-index: 100;
+}
+
+    .skip-link:focus {
+        top: 1rem;
+    }
+
+main {
+    padding: 2rem 0;
+}
+
+section {
+    background: white;
+    border: 1px solid #d7e4dd;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    padding: 2rem;
+}
+
+h2, h3 {
+    color: #194b3b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: #e4f1e9;
+    padding: 1.25rem;
+    border-radius: 6px;
+}
+
+    .card h3 {
+        margin-top: 0;
+    }
+
+main a {
+    color: #075b68;
+}
+
+#trivia {
+    background: #e4f1e9;
+}
+
+#fact li {
+    background-color: #c1dece;
+    color: #074751;
+    padding: 0 4px;
+    margin-bottom: 6px;
+    border-radius: 4px;
+}
+
+footer {
+    background: #194b3b;
+    color: white;
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Fern-Image {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+footer .container {
+    margin-right: auto;
+    margin-left: 10px;
+    width: 50%;
+}
+
+#safety {
+    font-size: 10px;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 1.25rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
